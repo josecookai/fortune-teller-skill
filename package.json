@@ -1,0 +1,29 @@
+{
+  "name": "fortune-teller",
+  "version": "1.0.0",
+  "description": "AI-powered fortune telling skill with BaZi, Zodiac, and Tarot",
+  "author": "Clawdbot",
+  "main": "fortune.py",
+  "keywords": ["fortune", "bazi", "zodiac", "tarot", "astrology"],
+  "scripts": {
+    "test": "python -m pytest test/",
+    "bazi": "python fortune.py bazi",
+    "zodiac": "python fortune.py zodiac",
+    "tarot": "python fortune.py tarot"
+  },
+  "dependencies": {},
+  "clawdbot": {
+    "commands": {
+      "fortune": {
+        "description": "AI fortune telling",
+        "subcommands": [
+          "bazi <birthdate> - Calculate BaZi chart",
+          "zodiac <sign> - Daily horoscope",
+          "tarot [question] - Tarot reading",
+          "match <sign1> <sign2> - Compatibility",
+          "today - Today's fortune"
+        ]
+      }
+    }
+  }
+}
